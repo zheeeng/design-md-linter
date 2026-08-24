@@ -1,0 +1,9 @@
+design-md-linter bundles portions of @google/design.md, which is licensed under
+the Apache License, Version 2.0.
+
+@google/design.md
+Copyright 2026 Google LLC
+https://github.com/google-labs-code/design.md
+
+The bundled dependency's license and attribution notices are preserved in the
+generated distribution where provided by its source package.
